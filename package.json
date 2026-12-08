@@ -1,0 +1,11 @@
+{
+  "name": "blog-des-de-word",
+  "version": "1.0.0",
+  "description": "Blog estàtic generat a partir de documents Word (.docx)",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "mammoth": "^1.8.0"
+  }
+}

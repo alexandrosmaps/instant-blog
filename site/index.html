@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quadern de ruta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== PART ESTÀTICA ===== -->
+  <header class="cap">
+    <a class="marca" href="#/">Àlex Barrufas</a>
+    <nav aria-label="Navegació principal">
+      <a href="#/" data-ruta="home">Inici</a>
+      <a href="#/articles" data-ruta="articles">Articles</a>
+      <a href="#/llibres" data-ruta="llibres">Llibres</a>
+      <a href="#/equip" data-ruta="equip">Equip</a>
+      <a href="#/sobre" data-ruta="sobre">Sobre el blog</a>
+      <a href="#contacte">Contacte</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h1>Àlex Barrufas</h1>
+    <p>Escriptor, copy i novelista</p>
+  </section>
+
+  <!-- ===== PART DINÀMICA (les entrades s'hi carreguen des de posts-data.js) ===== -->
+  <main id="contingut" aria-live="polite"></main>
+
+  <footer class="peu">
+    <p id="contacte" hidden></p>
+  </footer>
+
+  <script src="posts-data.js"></script>
+  <script src="equip-data.js"></script>
+  <script src="llibres-data.js"></script>
+  <script src="sobre-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
